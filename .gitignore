@@ -1,0 +1,30 @@
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Dossiers et fichiers de dépendances (si tu utilises Node.js)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Fichiers de build ou de distribution
+/dist/
+/build/
+/output/
+
+# Fichiers de configuration locale
+.env
+.env.local
+.env*.local
+
+# Fichiers de cache
+.cache/
+*.log
+
+# Fichiers IDE (Visual Studio Code, WebStorm, etc.)
+.vscode/
+.idea/
+*.suo
+*.user
